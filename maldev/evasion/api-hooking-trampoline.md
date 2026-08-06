@@ -241,7 +241,7 @@ unsigned long long uPatch = (unsigned long long)(Hook->pDetourfn);
 memcpy(&uTrampoline[6], &uPatch, sizeof(uPatch));
 ```
 
-## Conclusion
+## Outro
 
 This was me using trampoline to hook winapis. As usual I have uploaded the full source on [github](https://github.com/ZzN1NJ4/Malware-Development/blob/main/API%20Hooking%20-%20Trampoline/hook.h), and you can reach out to me on twitter ([@ZzN1NJ4](https://x.com/ZzN1NJ4)) if you find any mistakes (I have this weird feeling that I made some mistake which I'll find after reading this thrice). Thanks again. There are soo many things to do, but maybe I'll talk about IAT Hooking next.
 

@@ -373,7 +373,7 @@ int main(int argc, char* argv[]) {
 }
 ```
 
-## Conclusion
+## Outro
 
 That's it for now, I know I have gone hiatus for a while, but now I'll be more active and keep posting. I'll also write a Rust implementation soon soon.
 

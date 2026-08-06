@@ -459,7 +459,7 @@ We convert the RVA to file offset using the `Rva2Offset` function and then add t
   ucrtbased.dll
 ```
 
-## Conclusion
+## Outro
 
 There are a lot of things that needs to be fixed / be better but for now we were able to print most of the data related to the PE file. Although I need to work on printing the function names imported from a DLL as well as the relocations / resources / exported functions, etc. I do am thinking to fix all of it and create a Rust equivalent which does a better job at it. If you have any suggestions or feel that there is some mistake, you can reach out to me on [twitter](https://x.com/ZzN1NJ4). I have uploaded the whole project on [github](https://github.com/ZzN1NJ4/peXtractor) so do check that out.
 

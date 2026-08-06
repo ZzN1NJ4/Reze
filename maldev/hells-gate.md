@@ -491,7 +491,7 @@ And then I'll just compile and run the program, I had forgot to change the name 
 
 <figure><img src="../.gitbook/assets/image (5).png" alt=""><figcaption></figcaption></figure>
 
-## Conclusion
+## Outro
 
 It was satisfying to finally see it running, that's it for now, thanks :) Once again, I have uploaded the full source code on my [github](https://github.com/ZzN1NJ4/Malware-Development/blob/main/Hells%20Gate/main.c), so do check that out if required.
 

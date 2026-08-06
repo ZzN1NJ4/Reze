@@ -148,7 +148,7 @@ int main(int argc, char* argv[]) {
 }
 ```
 
-## Conclusion
+## Outro
 
 That's it for now, I'll update this same blog again later to showcase a similar technique to delete the file in windows 11 since this trick only works for windows 10 and below. If you think I made a mistake, you can reach out to me on twitter. Thanks.
 
