@@ -286,8 +286,8 @@ if (pFileHeader.Characteristics & IMAGE_FILE_32BIT_MACHINE) {
 	_32_BIT = TRUE;
 	info("32-Bit PE File \n");
 }
-info("Magic		@-- 0x%X", pOptionalHeader.Magic);
-info(".text Size		@-- 0x%X", pOptionalHeader.SizeOfCode);
+info("Magic		      @-- 0x%X", pOptionalHeader.Magic);
+info("SizeOfCode		@-- 0x%X", pOptionalHeader.SizeOfCode);
 info("Entry Point		@-- 0x%X", pOptionalHeader.AddressOfEntryPoint);
 if (_32_BIT) info("Base of Data		@-- 0x%X", pOptionalHeader32.BaseOfData);
 

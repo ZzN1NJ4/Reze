@@ -1,6 +1,6 @@
 # Table of contents
 
-## MalDev
+## <i class="fa-hat-witch">:hat-witch:</i> MalDev
 
 * [Misc](README.md)
   * [Block DLL Policy](maldev/misc/block-dll-policy.md)
@@ -28,7 +28,7 @@
   * [API Hooking - Detours I](maldev/rust-malware/api-hooking-detours-i.md)
 * [read](maldev/read.md)
 
-## WINTERNAL
+## <i class="fa-screwdriver-wrench">:screwdriver-wrench:</i> WINTERNAL
 
 * [PE Structure](winternal/pe-structure.md)
 * [PE Parser - peXtractor](winternal/pe-parser-pextractor.md)
@@ -36,17 +36,17 @@
 * [PEB & TEB](winternal/peb-and-teb.md)
 * [Dissecting PE with WinDbg](winternal/dissecting-pe-with-windbg.md)
 
-## Assembly - x86
+## <i class="fa-binary">:binary:</i> Assembly - x86
 
 * [x86 Architecture Overview](assembly-x86/x86-overview.md)
 * [x86 Basic Program](assembly-x86/x86-basic-program.md)
 
-## R.E.
+## <i class="fa-magnifying-glass-arrows-rotate">:magnifying-glass-arrows-rotate:</i> R.E.
 
 * [Reversing with x64dbg](r.e./reversing-with-x64dbg.md)
 * [Reversing with Ghidra](r.e./reversing-with-ghidra.md)
 
-## CTF WRITEUPS
+## <i class="fa-flag-pennant">:flag-pennant:</i> CTF WRITEUPS
 
 * [BITSCTF - 2025](ctf-writeups/bitsctf-2025/README.md)
   * [Reversing](ctf-writeups/bitsctf-2025/reversing.md)
@@ -66,11 +66,11 @@
 * [Hack The Box](ctf-writeups/hack-the-box/README.md)
   * [Administrator - Windows](ctf-writeups/hack-the-box/administrator-windows.md)
 
-## Hardware
+## <i class="fa-microchip">:microchip:</i> Hardware
 
 * [HTB - Low Logic](hardware/htb-low-logic.md)
 
-## General
+## <i class="fa-bird">:bird:</i> General
 
 * [About Me](<README (1) (1).md>)
 * [To Do](general/to-do.md)
